@@ -1,0 +1,5 @@
+print("1.", int(3.0))
+print("2.", float(3))
+print("3.", float("3"))
+print("4.", str(12.4))
+print("5.", bool(0))
